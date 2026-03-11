@@ -23,7 +23,7 @@ body {
   font-size: 12px;
   color: $color-dark-gray;
   background-color: $color-white;
-  // Use a slight transition for responsiveness smoothing
+  // Spicing with a slight transition for responsiveness smoothing
   transition: all 0.4s ease;
   overflow-x: hidden;
 }
@@ -53,9 +53,7 @@ a {
   transition: all 0.4s ease;
 }
 
-/* =========================
-NAVBAR
-========================= */
+/* NAVBAR styling */
 .navbar {
   position: absolute;
   top: 0;
@@ -105,9 +103,7 @@ NAVBAR
   }
 }
 
-/* =========================
-MOBILE MENU
-========================= */
+/* MOBILE MENU styling */
 .mobile-menu-overlay {
   position: fixed;
   top: 0;
@@ -157,9 +153,7 @@ MOBILE MENU
   }
 }
 
-/* =========================
-HERO SECTION
-========================= */
+/* my HERO SECTION style */
 .hero {
   display: flex;
   min-height: 65vh;
@@ -188,9 +182,7 @@ HERO SECTION
   }
 }
 
-/* =========================
-SLIDER
-========================= */
+/* SLIDER content and control*/
 .slider-content {
   padding: 4rem 6rem;
   
@@ -230,9 +222,7 @@ SLIDER
   }
 }
 
-/* =========================
-SLIDER CONTROLS
-========================= */
+/* SLIDER CONTROLS */
 .slider-controls {
   position: absolute;
   bottom: 0;
@@ -253,9 +243,7 @@ SLIDER CONTROLS
   }
 }
 
-/* =========================
-ABOUT SECTION
-========================= */
+/* ABOUT SECTION styling */
 .about {
   display: flex;
   
@@ -293,9 +281,7 @@ ABOUT SECTION
   }
 }
 
-/* =========================
-RESPONSIVE MEDIA QUERIES
-========================= */
+/* RESPONSIVE MEDIA QUERIES for all screen size */
 @media screen and (max-width: $breakpoint-lg) {
   .hero {
     &__content-container {
