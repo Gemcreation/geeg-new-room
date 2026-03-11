@@ -2,10 +2,9 @@ import React from 'react';
 import logo from '../assets/images/logo.svg';
 import hamburger from '../assets/images/icon-hamburger.svg';
 
-// ===================================
+
 // NAVBAR COMPONENT
 // Renders the top navigation including the logo and links
-// ===================================
 const Navbar = ({ onMenuOpen }) => {
   return (
     <nav className="navbar">

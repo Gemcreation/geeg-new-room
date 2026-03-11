@@ -39,10 +39,9 @@ const sliderData = [
   }
 ];
 
-// ===================================
+
 // HERO SLIDER COMPONENT
 // Main layout container for the top section
-// ===================================
 const HeroSlider = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
