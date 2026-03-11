@@ -1,0 +1,390 @@
+/* =========================
+VARIABLES & RESETS
+========================= */
+$breakpoint-xl: 1200px;
+$breakpoint-lg: 992px;
+$breakpoint-md: 768px;
+$breakpoint-sm: 480px;
+
+$color-dark-gray: hsl(0, 0%, 63%);
+$color-black: hsl(0, 0%, 0%);
+$color-white: hsl(0, 0%, 100%);
+$color-very-dark-gray: hsl(0, 0%, 27%);
+$color-hover-gray: hsl(0, 0%, 40%); // for slider controls background hover
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 12px;
+  color: $color-dark-gray;
+  background-color: $color-white;
+  // Use a slight transition for responsiveness smoothing
+  transition: all 0.4s ease;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  color: $color-black;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+p {
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  transition: all 0.4s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.4s ease;
+}
+
+/* =========================
+NAVBAR
+========================= */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 4rem;
+  display: flex;
+  align-items: center;
+  z-index: 10;
+  
+  &__mobile-trigger {
+    display: none;
+  }
+  
+  &__logo {
+    margin-right: 4rem;
+  }
+  
+  &__links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    
+    a {
+      color: $color-white;
+      font-weight: 500;
+      font-size: 14px;
+      padding-bottom: 0.5rem;
+      position: relative;
+      
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 0;
+        transform: translateX(-50%);
+        height: 2px;
+        background-color: $color-white;
+        transition: width 0.3s ease;
+      }
+      
+      &:hover::after {
+        width: 50%;
+      }
+    }
+  }
+}
+
+/* =========================
+MOBILE MENU
+========================= */
+.mobile-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 999;
+}
+
+.mobile-menu {
+  background-color: $color-white;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 1000;
+  
+  &__close {
+    margin-right: auto;
+    padding: 1rem;
+  }
+  
+  &__links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+    margin-left: 1rem;
+    
+    a {
+      color: $color-black;
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: lowercase;
+    }
+  }
+  
+  &__backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+  }
+}
+
+/* =========================
+HERO SECTION
+========================= */
+.hero {
+  display: flex;
+  min-height: 65vh;
+  position: relative;
+  
+  &__image-container {
+    flex: 6;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    // Removed specific image transition to keep it immediate or handle separately
+  }
+  
+  &__content-container {
+    flex: 4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+  }
+}
+
+/* =========================
+SLIDER
+========================= */
+.slider-content {
+  padding: 4rem 6rem;
+  
+  &__inner {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+  
+  &__title {
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+    margin-bottom: 1.5rem;
+  }
+  
+  &__description {
+    color: $color-dark-gray;
+    margin-bottom: 2rem;
+  }
+  
+  &__button {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 12px;
+    color: $color-black;
+    
+    &:hover, &:hover .slider-content__button-icon {
+      color: $color-dark-gray;
+      opacity: 0.5;
+    }
+    
+    &-icon {
+      transition: opacity 0.4s ease;
+    }
+  }
+}
+
+/* =========================
+SLIDER CONTROLS
+========================= */
+.slider-controls {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  background-color: $color-black;
+  
+  &__btn {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    &:hover {
+      background-color: $color-hover-gray;
+    }
+  }
+}
+
+/* =========================
+ABOUT SECTION
+========================= */
+.about {
+  display: flex;
+  
+  &__image-container {
+    flex: 3;
+    
+    &--dark {
+      background-color: #000;
+    }
+    
+    &--light {
+      background-color: #fff;
+    }
+  }
+  
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  &__text-container {
+    flex: 4;
+    padding: 4rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  &__title {
+    font-size: 1rem;
+    letter-spacing: 6px;
+    margin-bottom: 1rem;
+  }
+}
+
+/* =========================
+RESPONSIVE MEDIA QUERIES
+========================= */
+@media screen and (max-width: $breakpoint-lg) {
+  .hero {
+    &__content-container {
+      flex: 5;
+    }
+    &__image-container {
+      flex: 5;
+    }
+  }
+  
+  .slider-content {
+    padding: 3rem;
+  }
+}
+
+@media screen and (max-width: $breakpoint-md) {
+  .navbar {
+    padding: 2.5rem;
+    justify-content: center;
+    
+    &__mobile-trigger {
+      display: block;
+      position: absolute;
+      left: 2.5rem;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    
+    &__logo {
+      margin-right: 0;
+    }
+    
+    &__links {
+      display: none; // hide desktop links
+    }
+  }
+  
+  .hero {
+    flex-direction: column;
+    min-height: auto;
+    
+    &__image-container {
+      width: 100%;
+      height: 60vh;
+    }
+    
+    &__content-container {
+      width: 100%;
+    }
+  }
+  
+  .slider-controls {
+    right: 0;
+    left: auto;
+    bottom: 0px;
+    // Move slightly upwards into the image as per mobile design
+    
+    &__btn {
+      width: 60px;
+      height: 60px;
+    }
+  }
+  
+  .about {
+    flex-direction: column;
+    
+    &__image-container {
+      width: 100%;
+      height: 300px; // Provide explicit height since it's no longer flexed horizontally
+    }
+    
+    &__text-container {
+      padding: 3rem 2rem;
+    }
+  }
+}
+
+@media screen and (max-width: $breakpoint-sm) {
+  .hero {
+    &__image-container {
+      height: 50vh;
+    }
+  }
+  
+  .slider-content {
+    padding: 4rem 2rem;
+    
+    &__title {
+      font-size: 2rem;
+    }
+  }
+}
