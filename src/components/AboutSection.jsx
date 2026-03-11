@@ -2,10 +2,9 @@ import React from 'react';
 import aboutDark from '../assets/images/image-about-dark.jpg';
 import aboutLight from '../assets/images/image-about-light.jpg';
 
-// ===================================
+
 // ABOUT SECTION COMPONENT
-// Handles the bottom multi-column section
-// ===================================
+// Handles the bottom 3 multi-column section, havig two images both left and right with a text content at the middle.
 const AboutSection = () => {
   return (
     <section className="about">

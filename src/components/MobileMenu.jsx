@@ -1,17 +1,16 @@
 import React from 'react';
 import closeIcon from '../assets/images/icon-close.svg';
 
-// ===================================
+
 // MOBILE MENU COMPONENT
 // Handles the full-screen overlay menu for mobile devices
-// ===================================
 const MobileMenu = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   return (
     <div className="mobile-menu-overlay">
       <div className="mobile-menu">
-        <button className="mobile-menu__close" onClick={onClose} aria-label="Close menu">
+        <button className="mobile-menu__close" onClick={onClose} >
           <img src={closeIcon} alt="Close" />
         </button>
         <ul className="mobile-menu__links">

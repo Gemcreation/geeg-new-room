@@ -9,7 +9,7 @@ const Navbar = ({ onMenuOpen }) => {
   return (
     <nav className="navbar">
       <div className="navbar__mobile-trigger">
-        <button className="navbar__hamburger" onClick={onMenuOpen} aria-label="Open mobile menu">
+        <button className="navbar__hamburger" onClick={onMenuOpen}>
           <img src={hamburger} alt="Menu" />
         </button>
       </div>
