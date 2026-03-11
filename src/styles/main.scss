@@ -29,7 +29,7 @@ body {
 }
 
 h1, h2, h3 {
-  color: $color-black;
+  color: hsl(0, 0%, 0%);
   font-weight: 700;
   line-height: 1.1;
 }
@@ -78,7 +78,7 @@ a {
     gap: 2rem;
     
     a {
-      color: $color-white;
+      color: hsl(0, 0%, 100%);
       font-weight: 500;
       font-size: 14px;
       padding-bottom: 0.5rem;
@@ -92,7 +92,7 @@ a {
         width: 0;
         transform: translateX(-50%);
         height: 2px;
-        background-color: $color-white;
+        background-color: hsl(0, 0%, 100%);
         transition: width 0.3s ease;
       }
       
@@ -114,7 +114,7 @@ a {
 }
 
 .mobile-menu {
-  background-color: $color-white;
+  background-color: hsl(0, 0%, 100%);
   padding: 2.5rem 1.5rem;
   display: flex;
   align-items: center;
@@ -135,7 +135,7 @@ a {
     margin-left: 1rem;
     
     a {
-      color: $color-black;
+      color: hsl(0, 0%, 0%);
       font-weight: 700;
       font-size: 14px;
       text-transform: lowercase;
@@ -170,7 +170,7 @@ a {
     height: 100%;
     object-fit: cover;
     display: block;
-    // Removed specific image transition to keep it immediate or handle separately
+    // to handle the image flow
   }
   
   &__content-container {
@@ -192,27 +192,27 @@ a {
   }
   
   &__title {
-    font-size: 2.5rem;
+    font-size: 2rem;
     letter-spacing: -1px;
     margin-bottom: 1.5rem;
   }
   
   &__description {
-    color: $color-dark-gray;
-    margin-bottom: 2rem;
+    color: hsl(0, 0%, 63%);
+    margin-bottom: 1.5rem;
   }
   
   &__button {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
-    font-size: 1rem;
+    gap: 1.3rem;
+    font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 12px;
-    color: $color-black;
+    color: hsl(0, 0%, 0%);
     
     &:hover, &:hover .slider-content__button-icon {
-      color: $color-dark-gray;
+      color: hsl(0, 0%, 63%);
       opacity: 0.5;
     }
     

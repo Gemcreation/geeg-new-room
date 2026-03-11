@@ -14,10 +14,9 @@ import mobileImg1 from '../assets/images/mobile-image-hero-1.jpg';
 import mobileImg2 from '../assets/images/mobile-image-hero-2.jpg';
 import mobileImg3 from '../assets/images/mobile-image-hero-3.jpg';
 
-// ===================================
-// SLIDER DATA
+
+// SLIDER DATA/ text content
 // Data array for the slider contents
-// ===================================
 const sliderData = [
   {
     desktopImage: desktopImg1,
@@ -42,6 +41,7 @@ const sliderData = [
 
 // HERO SLIDER COMPONENT
 // Main layout container for the top section
+//making us eof state knowlegde
 const HeroSlider = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
