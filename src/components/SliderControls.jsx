@@ -8,11 +8,11 @@ import arrowRight from '../assets/images/icon-angle-right.svg';
 const SliderControls = ({ onPrev, onNext }) => {
   return (
     <div className="slider-controls">
-      <button className="slider-controls__btn" onClick={onPrev} aria-label="Previous slide">
-        <img src={arrowLeft} alt="" />
+      <button className="slider-controls__btn" onClick={onPrev} >
+        <img src={arrowLeft} alt="control arrow" />
       </button>
-      <button className="slider-controls__btn" onClick={onNext} aria-label="Next slide">
-        <img src={arrowRight} alt="" />
+      <button className="slider-controls__btn" onClick={onNext} >
+        <img src={arrowRight} alt="control arrow" />
       </button>
     </div>
   );

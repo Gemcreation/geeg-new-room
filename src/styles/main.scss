@@ -1,16 +1,11 @@
-/* =========================
-VARIABLES & RESETS
-========================= */
-$breakpoint-xl: 1200px;
-$breakpoint-lg: 992px;
-$breakpoint-md: 768px;
-$breakpoint-sm: 480px;
+/* VARIABLES & RESETS */ //for scss style storage, though may not end up using it and just style striaght up.
 
-$color-dark-gray: hsl(0, 0%, 63%);
-$color-black: hsl(0, 0%, 0%);
-$color-white: hsl(0, 0%, 100%);
-$color-very-dark-gray: hsl(0, 0%, 27%);
-$color-hover-gray: hsl(0, 0%, 40%); // for slider controls background hover
+// $color-dark-gray: hsl(0, 0%, 63%);
+// $color-black: hsl(0, 0%, 0%);
+// $color-white: hsl(0, 0%, 100%);
+// $color-very-dark-gray: hsl(0, 0%, 27%);
+// $color-hover-gray: hsl(0, 0%, 40%); 
+// for slider controls background hover
 
 * {
   margin: 0;
@@ -228,17 +223,17 @@ a {
   bottom: 0;
   left: 0;
   display: flex;
-  background-color: $color-black;
+  background-color: hsl(0, 0%, 0%);
   
   &__btn {
-    width: 80px;
-    height: 80px;
+    width: 70px;
+    height: 70px;
     display: flex;
     justify-content: center;
     align-items: center;
     
     &:hover {
-      background-color: $color-hover-gray;
+      background-color: hsl(0, 0%, 63%);
     }
   }
 }
@@ -248,7 +243,7 @@ a {
   display: flex;
   
   &__image-container {
-    flex: 3;
+    flex: 3.5;
     
     &--dark {
       background-color: #000;
@@ -282,7 +277,7 @@ a {
 }
 
 /* RESPONSIVE MEDIA QUERIES for all screen size */
-@media screen and (max-width: $breakpoint-lg) {
+@media screen and (max-width: 992px) {
   .hero {
     &__content-container {
       flex: 5;
@@ -297,7 +292,7 @@ a {
   }
 }
 
-@media screen and (max-width: $breakpoint-md) {
+@media screen and (max-width: 768px) {
   .navbar {
     padding: 2.5rem;
     justify-content: center;
@@ -315,7 +310,7 @@ a {
     }
     
     &__links {
-      display: none; // hide desktop links
+      display: none; // this to hide desktop links when on mobile
     }
   }
   
@@ -359,7 +354,7 @@ a {
   }
 }
 
-@media screen and (max-width: $breakpoint-sm) {
+@media screen and (max-width: 480px) {
   .hero {
     &__image-container {
       height: 50vh;
