@@ -2,7 +2,8 @@ import React from 'react';
 import logo from '../assets/images/logo.svg';
 import hamburger from '../assets/images/icon-hamburger.svg';
 
-
+//My GeegStack final project
+//By Abdulmojeed Ibrahim Kolawole (Gem)
 // NAVBAR COMPONENT
 // Renders the top navigation including the logo and links
 const Navbar = ({ onMenuOpen }) => {

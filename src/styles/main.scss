@@ -16,8 +16,8 @@
 body {
   font-family: 'League Spartan', sans-serif;
   font-size: 12px;
-  color: $color-dark-gray;
-  background-color: $color-white;
+  color: hsl(0, 0%, 63%);
+  background-color: hsl(0, 0%, 100%);
   // Spicing with a slight transition for responsiveness smoothing
   transition: all 0.4s ease;
   overflow-x: hidden;
