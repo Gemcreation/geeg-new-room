@@ -9,7 +9,7 @@ import desktopImg1 from '../assets/images/desktop-image-hero-1.jpg';
 import desktopImg2 from '../assets/images/desktop-image-hero-2.jpg';
 import desktopImg3 from '../assets/images/desktop-image-hero-3.jpg';
 
-// Import Mobile Images for easy responsiveness
+// Import Mobile Images for easy responsiveness while resizing the view
 import mobileImg1 from '../assets/images/mobile-image-hero-1.jpg';
 import mobileImg2 from '../assets/images/mobile-image-hero-2.jpg';
 import mobileImg3 from '../assets/images/mobile-image-hero-3.jpg';
@@ -74,9 +74,7 @@ const HeroSlider = () => {
       
       <div className="hero__image-container">
         <img 
-          src={isMobile ? activeData.mobileImage : activeData.desktopImage} 
-          alt="Room furniture" 
-          className="hero__image"
+          src={isMobile ? activeData.mobileImage : activeData.desktopImage} alt="Room furniture" className="hero__image"
         />
         {isMobile && <SliderControls onPrev={handlePrev} onNext={handleNext} />}
       </div>
